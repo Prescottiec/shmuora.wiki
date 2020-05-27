@@ -1,1 +1,5 @@
+* [Backend Routes](https://github.com/Prescottiec/shmuora/wiki/Home/backend-routes)
+* [Frontend Routes](https://github.com/Prescottiec/shmuora/wiki/Home/frontend-routes)
 * [MVP list](https://github.com/Prescottiec/shmuora/wiki/mvp-list)
+* [Sample State](https://github.com/Prescottiec/shmuora/wiki/Home/sample-state)
+* [Schema](https://github.com/Prescottiec/shmuora/wiki/Home/schema)
