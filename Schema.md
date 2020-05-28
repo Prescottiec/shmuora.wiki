@@ -18,7 +18,7 @@
 | -------- | -------- | -------- |
 | `id` | integer | not null, primary key, unique |
 | `question` | string | not null, indexed, unique |
-| `question_author_id` | integer | not null, foreign key |
+| `author_id` | integer | not null, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
