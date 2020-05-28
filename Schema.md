@@ -1,5 +1,10 @@
 # `Users`
 | Column | Datatype | Details |
 | -------- | -------- | -------- |
-| `id` | integer | not null, primary key, unique|
-| -------- | -------- | -------- |
+| `id` | integer | not null, primary key, unique |
+| `username` | string | not null, indexed, unique |
+| `email` | string | not null, indexed, unique |
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
