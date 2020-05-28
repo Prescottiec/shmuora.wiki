@@ -1,2 +1,2 @@
-`# Users`
+# `Users`
 | Column | Datatype | Details |
