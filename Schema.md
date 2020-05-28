@@ -1,2 +1,3 @@
 # `Users`
 | Column | Datatype | Details |
+| -------- | -------- | -------- |
